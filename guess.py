@@ -11,4 +11,7 @@ while guess != secret:
 
       if guess < secret: 
            print("Too low")
-           
+      elif guess > secret:
+           print("Too high")
+
+print("You got it in", tries, "guesses!")
